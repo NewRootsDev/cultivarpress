@@ -30,6 +30,8 @@ nav{display:flex;flex-wrap:wrap;gap:0 22px}nav a{padding:10px 0;text-decoration:
 .sub{font-weight:600;color:var(--soft);margin:6px 0 12px;line-height:1.35}
 ul{margin:14px 0 0;padding-left:1.1em}li{margin:5px 0}li::marker{color:#8a6fa3}
 .fmt{margin:16px 0;font-weight:600}
+.buys{display:flex;flex-wrap:wrap;gap:12px;margin:0}
+.grid .buy{margin-top:auto;align-self:start;justify-self:start}.grid article>p:has(+.buy){margin-bottom:16px}
 .grid{display:grid;gap:48px 32px;margin-top:40px}.four{grid-template-columns:repeat(4,minmax(0,1fr))}.five{grid-template-columns:repeat(5,minmax(0,1fr))}
 .grid article{font-size:16px;display:flex;flex-direction:column}.grid img{width:100%;aspect-ratio:17/22;object-fit:cover;object-position:top;margin-bottom:18px}
 #books .grid img{aspect-ratio:5/8}
