@@ -48,3 +48,4 @@ html:not(.ok){overflow:hidden}html.ok #gate{display:none}
 @media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.hero>img{order:-1;max-height:52vh}.live{grid-template-columns:minmax(0,1fr)}.feat:first-child{align-items:start;grid-template-columns:minmax(0,2fr) minmax(0,3fr)}}
 @media(max-width:600px){h3{font-size:24px}.grid{gap:36px 18px}.five{grid-template-columns:repeat(2,minmax(0,1fr))}.five h3{font-size:20px}header{position:static}nav{gap:0 16px}.feat,.feat:first-child{grid-template-columns:minmax(0,1fr)}.feat img{width:62%}#books .grid,#logs .grid{grid-template-columns:minmax(0,1fr)}#books .grid img,#logs .grid img{width:62%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.grid .buys{margin-top:auto;padding-top:16px}.grid .buys .buy{margin-top:0}
