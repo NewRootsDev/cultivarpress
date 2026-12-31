@@ -35,6 +35,7 @@ ul{margin:14px 0 0;padding-left:1.1em}li{margin:5px 0}li::marker{color:#8a6fa3}
 .grid{display:grid;gap:48px 32px;margin-top:40px}.four{grid-template-columns:repeat(4,minmax(0,1fr))}.five{grid-template-columns:repeat(5,minmax(0,1fr))}
 .grid article{font-size:16px;display:flex;flex-direction:column}.grid img{width:100%;aspect-ratio:17/22;object-fit:cover;object-position:top;margin-bottom:18px}
 #books .grid img{aspect-ratio:5/8}
+#es .grid article:nth-child(-n+6) img{aspect-ratio:5/8}
 .five h3{font-size:23px}
 .feat img,.grid img{box-shadow:0 10px 24px -12px rgb(20 8 28/.6)}
 .soon{margin-top:auto;padding-top:16px;font-weight:600}
